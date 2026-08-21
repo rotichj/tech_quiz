@@ -1,0 +1,29 @@
+# Build artifacts
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / VS Code
+.idea/
+.vscode/
+*.swp
+
+# EF Core
+*.mdf
+*.ldf
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# The web/ app manages its own ignores (node_modules, .next, .env*.local, etc.)
+# — see web/.gitignore.

@@ -1,0 +1,42 @@
+@TechnicalQuestions.Api_HostAddress = http://localhost:5114
+
+### List customers (paginated, optional search)
+GET {{TechnicalQuestions.Api_HostAddress}}/api/customers?pageNumber=1&pageSize=20&search=jane
+Accept: application/json
+
+### Get a single customer
+GET {{TechnicalQuestions.Api_HostAddress}}/api/customers/1
+Accept: application/json
+
+### Create a customer
+POST {{TechnicalQuestions.Api_HostAddress}}/api/customers
+Content-Type: application/json
+
+{
+  "firstName": "Jane",
+  "middleName": null,
+  "email": "jane.doe@example.com",
+  "country": "Kenya",
+  "phone": "+254700000000",
+  "gender": "Female",
+  "address": "123 Riverside Dr"
+}
+
+### Update a customer
+PUT {{TechnicalQuestions.Api_HostAddress}}/api/customers/1
+Content-Type: application/json
+
+{
+  "firstName": "Jane",
+  "middleName": "A.",
+  "email": "jane.doe@example.com",
+  "country": "Kenya",
+  "phone": "+254700000001",
+  "gender": "Female",
+  "address": "456 Riverside Dr"
+}
+
+### Soft-delete a customer
+DELETE {{TechnicalQuestions.Api_HostAddress}}/api/customers/1
+
+###
