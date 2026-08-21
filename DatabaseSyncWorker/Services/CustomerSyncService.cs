@@ -95,9 +95,6 @@ namespace DatabaseSyncWorker.Services
                     FirstName = firstName,
                     MiddleName = middleName,
                     Email = email,
-                    // JSONPlaceholder has no country field. Its sample addresses use US-style
-                    // zip codes (e.g. "92998-3874"), so "USA" is used as a documented default —
-                    // this only applies on first insert; it's never overwritten on re-sync.
                     Country = "USA",
                     Phone = string.IsNullOrWhiteSpace(user.Phone) ? "N/A" : user.Phone.Trim(),
                     // The source data has no gender field either; Other is the neutral default.
